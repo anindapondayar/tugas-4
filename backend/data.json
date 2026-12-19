@@ -1,0 +1,26 @@
+{
+  "pendaftaran": {
+    "proposal": [
+      { "id": 1, "nama": "Budi Santoso", "nim": "2021001", "judul": "Sistem Informasi Perpustakaan", "dosen": "Dr. Ani Lestari", "status": "Menunggu" }
+    ],
+    "sidang-akhir": [
+      { "id": 1, "nama": "Siti Rahma", "nim": "2020045", "judul": "Aplikasi Absensi Berbasis Web", "dosen": "Dr. Ani Lestari", "status": "Disetujui" }
+    ],
+    "sidang-tutup": [
+      { "id": 1, "nama": "Rudi Hartono", "nim": "2019033", "judul": "Analisis Sentimen Media Sosial", "dosen": "Prof. Dedi Kurniawan", "status": "Ditolak" }
+    ]
+  },
+  "berita": [
+    { "id": 1, "judul": "Pendaftaran Proposal Dibuka", "isi": "Pendaftaran seminar proposal semester genap telah dibuka.", "tanggal": "2026-12-01" },
+    { "id": 2, "judul": "Workshop Node JS dan React", "isi": "Workshop pengembangan web fullstack akan diadakan bulan depan.", "tanggal": "2026-12-05" }
+  ],
+  "karir": [
+    { "id": 1, "posisi": "Frontend Developer", "perusahaan": "PT Teknologi Maju", "lokasi": "Jakarta", "deskripsi": "Menguasai React dan Tailwind." },
+    { "id": 2, "posisi": "Backend Developer", "perusahaan": "PT Digital Nusantara", "lokasi": "Bandung", "deskripsi": "Menguasai Node.js dan Express." }
+  ],
+  "yudisium": {
+    "tanggal": "2027-01-15",
+    "tempat": "Aula Utama Kampus",
+    "syarat": "Lulus semua mata kuliah, bebas pustaka, bebas administrasi, dan sudah mengumpulkan laporan akhir."
+  }
+}
